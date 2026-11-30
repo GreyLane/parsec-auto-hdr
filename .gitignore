@@ -1,0 +1,16 @@
+# Runtime state & logs
+config.json
+restore.json
+restore.json.new
+run.lock
+stop.request
+*.log
+probe.json
+probe.error.txt
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp

@@ -1,0 +1,9 @@
+{
+  "targetStableKey": "",
+  "targetDevicePath": "",
+  "requireSingleDisplay": true,
+  "restoreDelaySeconds": 10,
+  "degradedRestoreDelaySeconds": 15,
+  "startupGraceSeconds": 90,
+  "logPath": ""
+}
